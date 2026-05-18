@@ -261,7 +261,7 @@ JSON	User data storage
 🔥 Installation
 1️⃣ Clone Repository
 
-git clone https://github.com/yourusername/NeuroChess-AI.git
+[git clone (https://github.com/udaykiran1324uk-gif/ChessForge-AI.git)]
 
 2️⃣ Install Dependencies
 
